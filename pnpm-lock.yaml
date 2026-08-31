@@ -61,6 +61,38 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
+  apps/simulator:
+    dependencies:
+      '@smartmusic/client':
+        specifier: workspace:*
+        version: link:../../packages/client
+      '@smartmusic/core':
+        specifier: workspace:*
+        version: link:../../packages/core
+    devDependencies:
+      '@smartmusic/server':
+        specifier: workspace:*
+        version: link:../server
+      '@types/node':
+        specifier: ^22.19.0
+        version: 22.20.1
+      tsx:
+        specifier: ^4.20.6
+        version: 4.23.13
+      typescript:
+        specifier: ^5.9.3
+        version: 5.9.3
+
+  packages/client:
+    dependencies:
+      '@smartmusic/core':
+        specifier: workspace:*
+        version: link:../core
+    devDependencies:
+      typescript:
+        specifier: ^5.9.3
+        version: 5.9.3
+
   packages/core:
     dependencies:
       zod:
