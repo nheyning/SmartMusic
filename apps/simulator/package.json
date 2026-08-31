@@ -1,0 +1,25 @@
+{
+  "name": "@smartmusic/simulator",
+  "version": "0.1.0",
+  "description": "SmartMusic virtual crowd: simulated dancers that connect to a live server over the real protocol",
+  "license": "GPL-3.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "tsx src/index.ts",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@smartmusic/client": "workspace:*",
+    "@smartmusic/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@smartmusic/server": "workspace:*",
+    "@types/node": "^22.19.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
